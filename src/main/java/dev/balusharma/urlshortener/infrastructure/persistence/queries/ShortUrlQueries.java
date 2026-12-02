@@ -30,7 +30,7 @@ public final class ShortUrlQueries {
     public static final String updateLongUrl = """
             UPDATE "ShortUrlTable"
             SET "LongUrl" = :longUrl,
-                "HashedLongUrl = :hashedLongUrl
+                "HashedLongUrl" = :hashedLongUrl
             WHERE "ShortUrl" =:shortUrl
             AND "UserId" = :userId;
     """;
