@@ -115,6 +115,8 @@ public class ShortUrlService {
             throw new UrlNotFoundException(shortUrl);
         }
 
+        this.shortUrlCacheRepository.save(shortUrl, updatedLongUrl);
+
         return Optional.of(shortUrl);
     }
 }
