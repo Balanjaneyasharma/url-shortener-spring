@@ -311,3 +311,24 @@ The click-count worker runs every 10 seconds by default, with processed batch re
 ## Project Repository
 
 [GitHub - url-shortener-spring](https://github.com/Balanjaneyasharma/url-shortener-spring)
+
+
+## Future Enhancements
+
+### Link Management
+- [ ] Custom aliases — allow users to define custom short codes.
+- [ ] Link expiration — support configurable expiration dates.
+- [ ] Private URL sharing — allow URL owners to share private links with specific registered users.
+- [ ] Access management — support granting and revoking user-specific link permissions.
+
+### Analytics
+- [ ] Click analytics — provide detailed link usage statistics.
+- [ ] Traffic insights — track referral sources, geographic distribution and device information.
+
+### Application
+- [ ] Frontend dashboard — build a dashboard for URL creation, management and analytics.
+- [ ] Rate limiting — protect URL creation and authentication endpoints against abuse.
+
+### Infrastructure
+- [ ] Monitoring and observability — introduce application metrics, structured logging and health monitoring.
+- [ ] Deployment — deploy the application with production-ready configuration.
